@@ -23,8 +23,7 @@ You can use Google Sheets to:
 
 ### Example
 
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
-
+![Google Sheet Example](https://github.com/maryriva/-user-assistance-marina/blob/main/%D0%91%D0%B5%D0%B7%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8.png?raw=true)
 
 
 Task topic:
