@@ -4,18 +4,18 @@ Here you will find out about the basic functionality of Google Sheets and what t
 ### Detailed Overview
 
 You can use Google Sheets to:
-Structure information
-Keep the data in one place
-Calculate data
-Manage working process
-Create to-do list
-Write budgets
-Write reports
-Scheduling
-Write plans
-Plan events
-Diograms
-etc.
+* Structure information
+* Keep the data in one place
+* Calculate data
+* Manage working process
+* Create to-do list
+* Write budgets
+* Write reports
+* Scheduling
+* Write plans
+* Plan events
+* Diograms
+* etc.
 
 
  
